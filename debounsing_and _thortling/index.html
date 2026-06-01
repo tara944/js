@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>debounsing_and_thortling</title>
+    <style>
+        body{
+            min-height:300vh 
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>debounsing_and _thortling</h1>
+    </header>
+    <main>
+        <input type="text" id="input">
+        <h2>normal call: <span id="normal"></span>
+        <h2>debounce call: <span id="debounce"></span>
+        <h2>throttling call: <span id="throttling"></span>
+        </h2>
+
+    </main>
+    <script>
+        const inputField = document.getElementById('input')
+        inputField.addEventListener("input",logtext) 
+
+        function logtext(){
+            let text = inputField.value;
+            document.getElementById('normal').innerText = text
+        }
+  </script>
+   
+</body>
+</html>

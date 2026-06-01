@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Javascript Form Handling & Validation</title>
+
+    <style>
+
+        *{
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial;
+        }
+
+        .container{
+            max-width: min(92%, 600px);
+            margin-inline: auto;
+        }
+
+        form{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        form > *{
+            flex-basis: calc((100% - 20px) / 2);
+        }
+
+        input:not([type="checkbox"],
+        [type="radio"],
+        [type="submit"],
+        [type="reset"]),
+        textarea,
+        select{
+
+            display: block;
+            width: 100%;
+            padding: 8px;
+        }
+
+        .error{
+            color: red;
+            font-size: 14px;
+            margin-top: 5px;
+            display: block;
+        }
+
+        textarea{
+            resize: vertical;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main>
+
+        <div class="container">
+
+            <h2>Registration Form</h2>
+
+            <form action="#" id="registrationForm">
+
+                <!-- NAME -->
+
+                <div>
+
+                    <label for="name">Name</label>
+
+                    <input
+                        minlength="3"
+                        required
+                        type="text"
+                        id="name"
+                        name="name"
+                        value="tara singh"
+                        autofocus
+                    >
+
+                </div>
+
+                <!-- EMAIL -->
+
+                <div>
+
+                    <label for="mail">Email</label>
+
+                    <input
+                        required
+                        type="email"
+                        id="mail"
+                        name="email"
+                        placeholder="bob@gmail.com"
+                    >
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div>
+
+                    <label for="password">Password</label>
+
+                    <input
+                        required
+                        type="password"
+                        id="password"
+                        name="password"
+                    >
+
+                </div>
+
+                <!-- AGE -->
+
+                <div>
+
+                    <label for="age">Age</label>
+
+                    <input
+                        type="number"
+                        id="age"
+                        name="age"
+                        readonly
+                    >
+
+                </div>
+
+                <!-- DOB -->
+
+                <div>
+
+                    <label for="dob">DOB</label>
+
+                    <input
+                        required
+                        type="date"
+                        id="dob"
+                        name="dob"
+                        value="2000-02-03"
+                    >
+
+                </div>
+
+                <!-- GENDER -->
+
+                <div>
+
+                    <label>Gender</label>
+
+                    <br>
+
+                    <input
+                        required
+                        type="radio"
+                        id="male"
+                        name="gender"
+                        value="Male"
+                    >
+
+                    <label for="male">Male</label>
+
+                    <input
+                        required
+                        type="radio"
+                        id="female"
+                        name="gender"
+                        value="Female"
+                    >
+
+                    <label for="female">Female</label>
+
+                    <input
+                        required
+                        type="radio"
+                        id="other"
+                        name="gender"
+                        value="Other"
+                    >
+
+                    <label for="other">Other</label>
+
+                </div>
+
+                <!-- SKILLS -->
+
+                <div>
+
+                    <label>Skills</label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        id="C"
+                        name="skills"
+                        value="C Language"
+                    >
+
+                    <label for="C">C Language</label>
+
+                    <input
+                        type="checkbox"
+                        id="python"
+                        name="skills"
+                        value="Python"
+                    >
+
+                    <label for="python">Python</label>
+
+                    <input
+                        type="checkbox"
+                        id="HTML"
+                        name="skills"
+                        value="HTML"
+                    >
+
+                    <label for="HTML">HTML</label>
+
+                    <input
+                        type="checkbox"
+                        id="CSS"
+                        name="skills"
+                        value="CSS"
+                    >
+
+                    <label for="CSS">CSS</label>
+
+                </div>
+
+                <!-- QUALIFICATION -->
+
+                <div>
+
+                    <label for="qualification">
+                        Highest Qualification
+                    </label>
+
+                    <select
+                        name="qualification"
+                        id="qualification"
+                    >
+
+                        <option value="">
+                            Select One
+                        </option>
+
+                        <option value="Web Development">
+                            Web Development
+                        </option>
+
+                        <option value="Graphic Design">
+                            Graphic Design
+                        </option>
+
+                        <option value="UI/UX">
+                            UI/UX
+                        </option>
+
+                        <option value="App Development">
+                            App Development
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- RESUME -->
+
+                <div>
+
+                    <label for="resume">
+                        Attach CV
+                    </label>
+
+                    <input
+                        type="file"
+                        name="cv"
+                        id="resume"
+                    >
+
+                </div>
+
+                <!-- INTRODUCTION -->
+
+                <div>
+
+                    <label for="introduction">
+                        Introduce Yourself
+                    </label>
+
+                    <textarea
+                        name="introduction"
+                        id="introduction"
+                        rows="4"
+                    ></textarea>
+
+                </div>
+
+                <!-- BUTTONS -->
+
+                <div>
+
+                    <button type="reset">
+                        Clear Form
+                    </button>
+
+                    <input
+                        type="submit"
+                        value="Submit"
+                    >
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

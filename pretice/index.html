@@ -1,0 +1,119 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height:100px;
+            width: 100px;
+            border: 1px solid black;
+            margin: 5px;
+            text-align: center;
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body> -->
+    <!-- <h2>hello jawa script</h2> --> //task One
+      <!-- <div class="box"> fist div</div>
+      <div class="box">second div</div>
+      <div class="box"> third div</div> -->
+      <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Debounce Example</title>
+</head>
+<body>
+
+    <h2>Debouncing Example</h2>
+
+    <input type="text" id="search" placeholder="Type here">
+
+    <script>
+
+        function debounce(fn, delay){
+
+            let timer;
+
+            return function(){
+
+                clearTimeout(timer);
+
+                timer = setTimeout(() => {
+
+                    fn();
+
+                }, delay);
+            };
+        }
+
+        function searchData(){
+
+            console.log("API Call");
+
+        }
+
+        let betterFunction = debounce(searchData, 1000);
+
+        let input = document.getElementById("search");
+
+        input.addEventListener("keyup", betterFunction);
+
+    </script>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Throttle Example</title>
+
+    <style>
+
+        body{
+            height: 2000px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h2>Scroll Down</h2>
+
+    <script>
+
+        function throttle(fn, delay){
+
+            let lastCall = 0;
+
+            return function(){
+
+                let now = new Date().getTime();
+
+                if(now - lastCall < delay){
+                    return;
+                }
+
+                lastCall = now;
+
+                fn();
+            };
+        } 
+
+        function handleScroll(){
+
+            console.log("Scrolling");
+
+        }
+
+        let betterScroll = throttle(handleScroll, 1000);
+
+        window.addEventListener("scroll", betterScroll);
+
+    </script>
+
+</body>
+</html>
